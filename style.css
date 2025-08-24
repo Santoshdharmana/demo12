@@ -1,0 +1,58 @@
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* border: 100% solid white; */
+  box-shadow: 2px 2px 5px rgb(210, 205, 205);
+}
+
+ol{
+  list-style-type: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.signup{
+  background-color: blue;
+  padding: 4px 20px 2px 0px;
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border: none;
+  /* font-size: ; */
+}
+
+.sublinks{
+  height: 200px;
+  width: 120px;
+  border: 2px solid black;
+  display: none;
+  border-radius: 10px;
+  position: absolute;
+  top: 50px;
+  left: 0px;
+  background-color: white;
+  /* justify-content: center; */
+  /* align-items: center; */
+  /* display: flex; */
+  
+
+}
+
+.link:hover .sublinks{
+   display: block;
+}
+
+.link{
+  position: relative;
+}
+
+.icon{
+   font-size: 1.7rem;
+}
